@@ -1,11 +1,11 @@
-TITULO:
+**TITULO**:
 Musicoterapia en una UCI pediátrica: "El uso de la música como emergente emocional en el proceso de intervención con niños en situación de riesgo"
 
-RESUMEN:
+**RESUMEN**:
 La musicoterapia se considera una terapia complementaria que se puede utilizar en muchos ámbitos, uno de ellos la Unidad de Cuidados Intensivos. Esta demostrado que afecta al bienestar fisico y psíquico, controlando los niveles de ansiedad y constantes vitales.
 El uso de la musicoterapia en las Unidades de Cuidados Intensivos Pediatricas, ayuda a los pacientes infantiles a superar el miedo e inseguridad que el hospital provoca, su situación o su dolor. Además se produce una estimulación de la expresión y comunicación del niño, en colaboración de la improvisación. 
 El estudio se realiza con niños de entre seis meses y dieciseis años, de los cuales un muy bajo porcentaje presentaba sedación. 
 Su objetivo principal es el estudio de los efectos de la música sobre el niño. La relajación. Medir variación de constantes vitales. Incluir a la familia para un beneficio del niño. 
 Gracias a la musicoterapia se puede humanizar este ámbito hospitalario, que la gran mayoria de veces es muy dificil.
-LINK: 
+**LINK**: 
 https://revistas.uam.es/index.php/rim/article/view/7721/8290 
