@@ -22,7 +22,7 @@ Gracias a la musicoterapia se puede humanizar este ámbito hospitalario, que la 
 **LINK**: 
 https://revistas.uam.es/index.php/rim/article/view/7721/8290 
 
-## Artículo 3 (Risoterapia)
+## *Artículo 3* (Risoterapia)
 
 **TÍTULO**:Ética de la risoterapia: una formación necesaria en terapias complementarias para profesionales de enfermería
 
