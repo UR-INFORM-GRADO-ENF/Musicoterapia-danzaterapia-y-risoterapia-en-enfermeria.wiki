@@ -30,3 +30,13 @@ https://revistas.uam.es/index.php/rim/article/view/7721/8290
 Este artículo se centra en el estudio de la risoterapia. La parte que cabe destacar del artículo en la evolución histórica de este tipo de terapia. Muestra como comenzó en la antigua cultura china, posteriormente en la India, también muestra la figura del hechicero y como poco a poco se fue evolucionando hasta llegar a lo que hoy en día es la risoterapia.
 
 **LINK**: https://dialnet.unirioja.es/servlet/articulo?codigo=6476441
+
+## *Artículo 4* (Risoterapia)
+
+**TÍTULO**: Terapias complementarias de los cuidados: humor y risoterapia
+
+**RESUMEN**:
+En este segundo artículo sin embargo explica la fisiología de la risa. Además, explica los distintos beneficios que la risoterapia puede aportar. Otra de las aportaciones del artículo, es mostrar como la risoterapia puede ser implantada en distintas áreas hospitalarias como pueden ser pediatría, cirugía...
+Por último, el artículo muestra distintas organizaciones alrededor del mundo cuyo eje de actuación es la risoterapia, ofreciendo curiosos datos de las mismas.
+
+**LINK**: https://dialnet.unirioja.es/servlet/articulo?codigo=1270913
