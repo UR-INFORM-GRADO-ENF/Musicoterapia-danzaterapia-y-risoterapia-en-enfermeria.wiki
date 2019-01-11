@@ -1,3 +1,0 @@
-En el caso de la musicoterapia, mediante el ritmo, sonido, armonía y melodía ,una persona puede obtener unos beneficios físicos, psíquicos, emocionales y sociales. Contribuye a una mejora de la comunicación, de las relaciones,  del aprendizaje, movimiento y expresión.
-Escogí un caso práctico donde se observa la influencia de la musicoterapia en en pacientes pediátricos que están en la planta de Cuidados Intensivos, de entre 6 meses y 14 años. 
-Como resultado se obtiene la mejora de las necesidades del pacientes, así como de sus constantes vitales, lo que hace que el paciente evolucione favorablemente durante su estancia en UCI. 
